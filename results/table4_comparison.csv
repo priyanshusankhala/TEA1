@@ -1,0 +1,5 @@
+Model,Fx_MAE_N,Fy_MAE_N,Fz_MAE_N,Notes
+Random Forest (40-clip s5sim),0.515,0.505,9.619,N=541
+MLP (40-clip s5sim),1.01,0.91,19.58,N=541
+"FEATS U-Net (paper, known)",0.29,0.23,0.8,Raw RGB image baseline
+"FEATS U-Net (paper, unseen)",0.3,0.22,1.19,Raw RGB image baseline

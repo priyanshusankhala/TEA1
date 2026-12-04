@@ -1,0 +1,9 @@
+{
+  "frames_with_detections": 651,
+  "total_detections": 24975,
+  "median_markers_per_frame": 40.0,
+  "mean_markers_per_frame": 38.36,
+  "median_payload_bytes": 160.0,
+  "raw_frame_bytes": 65536,
+  "compression_ratio_vs_256x256": 409.6
+}

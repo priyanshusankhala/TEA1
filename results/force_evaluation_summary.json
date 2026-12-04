@@ -1,0 +1,45 @@
+{
+  "n_total": 541,
+  "n_train": 406,
+  "n_test": 135,
+  "axes": {
+    "Fx": {
+      "RF_MAE": 0.515,
+      "RF_RMSE": 0.868,
+      "RF_R2": -0.136,
+      "MLP_MAE": 1.01,
+      "MLP_RMSE": 5.003,
+      "MLP_R2": -36.733
+    },
+    "Fy": {
+      "RF_MAE": 0.505,
+      "RF_RMSE": 0.922,
+      "RF_R2": -0.134,
+      "MLP_MAE": 0.91,
+      "MLP_RMSE": 4.075,
+      "MLP_R2": -21.17
+    },
+    "Fz": {
+      "RF_MAE": 9.619,
+      "RF_RMSE": 13.119,
+      "RF_R2": -0.011,
+      "MLP_MAE": 19.58,
+      "MLP_RMSE": 118.658,
+      "MLP_R2": -81.685
+    }
+  },
+  "published_unet_baseline": {
+    "FEATS U-Net (known indenters)": {
+      "Fx": 0.29,
+      "Fy": 0.23,
+      "Fz": 0.8,
+      "params": 1940947
+    },
+    "FEATS U-Net (unseen indenters)": {
+      "Fx": 0.3,
+      "Fy": 0.22,
+      "Fz": 1.19,
+      "params": 1940947
+    }
+  }
+}

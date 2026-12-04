@@ -1,0 +1,16 @@
+{
+    "server_ip": "127.0.0.1",
+    "port_client": "27715",
+    "port_app": "27725",
+    "source_type": "video",
+    "source_path": "/home/ubuntu/datasets/feats_scamp.mp4",
+    "source_fps": "30",
+    "hide_console": true,
+    "idle_mode": 0,
+    "gui_scale_percent": 100,
+    "maximum_threads": 128,
+    "palette": [
+        "../resources/sim_areg_default.BMP",
+        "../resources/sim_areg_saturation.BMP"
+    ]
+}
