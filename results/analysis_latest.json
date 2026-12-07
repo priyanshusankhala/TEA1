@@ -1,0 +1,56 @@
+{
+  "frames_with_records": 651,
+  "total_records": 24975,
+  "records_per_frame": {
+    "median": 40.0,
+    "mean": 38.36,
+    "p10": 26.0,
+    "p90": 50.0,
+    "max": 58
+  },
+  "fraction_records_area_le_2": 0.454,
+  "fraction_records_marker_sized_ge_16": 0.344,
+  "marker_sized_per_frame": {
+    "median": 13.0,
+    "p10": 6.0,
+    "p90": 20.0
+  },
+  "no_contact_frames_with_records": 22,
+  "contact_frames": 629,
+  "reference_built_from": "all processed frames",
+  "reference_nodes_within_8px_of_left_right_roi_border": 14,
+  "reference_grid_nn_spacing_px": {
+    "min": 6.2,
+    "median": 20.1,
+    "max": 42.0
+  },
+  "frames_with_>=25_records_by_official_split": {
+    "test_diff_sensor_new_gel": 15,
+    "test_unknown_indenters": 18,
+    "train": 229,
+    "val": 5,
+    "test": 312
+  },
+  "n_usable": 541,
+  "n_train": 406,
+  "n_test": 135,
+  "fraction_abs_Fx_lt_0.05N": 0.33,
+  "fraction_abs_Fy_lt_0.05N": 0.34,
+  "constant_predictor_on_same_test_split": {
+    "Fx": {
+      "const_median_MAE": 0.43143912774061793,
+      "const_mean_MAE": 0.43791112510670094,
+      "test_label_std": 0.8144217109205781
+    },
+    "Fy": {
+      "const_median_MAE": 0.4302748258293295,
+      "const_mean_MAE": 0.4303966744573588,
+      "test_label_std": 0.8653995492196794
+    },
+    "Fz": {
+      "const_median_MAE": 9.142488963305519,
+      "const_mean_MAE": 9.886966831064122,
+      "test_label_std": 13.049160602786033
+    }
+  }
+}
